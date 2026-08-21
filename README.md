@@ -98,8 +98,11 @@ lake build
 
 The Lean toolchain and mathlib revision are pinned. The formalization verifies the algebraic identities used in the spectral design, Lindblad parameter map, explicit stripe coefficients, and homogeneous Gaussian analysis. See [`lean4 formalization/README.md`](lean4%20formalization/README.md) for the precise scope.
 
-## Reference
+## References
 
 K. Ikeda,  
 **“Quantum Turing Patterns,” [`arXiv:2607.26331 [math-ph]`](https://arxiv.org/abs/2607.26331)**  
 [`Quantum_Turing_Patterns__Kazuki_Ikeda(2026).pdf`](Quantum_Turing_Patterns__Kazuki_Ikeda(2026).pdf)
+
+K. Ikeda,  
+**“A Zoology of Quantum Turing Patterns,” [`arXiv:2608.20151 [quant-ph]`](https://arxiv.org/abs/2608.20151)**  
