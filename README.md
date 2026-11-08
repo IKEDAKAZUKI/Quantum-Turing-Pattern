@@ -106,3 +106,7 @@ K. Ikeda,
 
 K. Ikeda,  
 **“A Zoology of Quantum Turing Patterns,” [`arXiv:2608.20151 [quant-ph]`](https://arxiv.org/abs/2608.20151)**  
+
+K. Ikeda,  
+**“Quantum entanglement as a resource for self-organization and stabilization,” [`arXiv:2608.20151 [quant-ph]`](https://arxiv.org/abs/2608.20151)**  
+[`https://github.com/IKEDAKAZUKI/Quantum-self-organization-and-stabilization`](https://github.com/IKEDAKAZUKI/Quantum-self-organization-and-stabilization)
