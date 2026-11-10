@@ -98,12 +98,31 @@ lake build
 
 The Lean toolchain and mathlib revision are pinned. The formalization verifies the algebraic identities used in the spectral design, Lindblad parameter map, explicit stripe coefficients, and homogeneous Gaussian analysis. See [`lean4 formalization/README.md`](lean4%20formalization/README.md) for the precise scope.
 
-## References
+## Citation
 
 K. Ikeda,  
 **“Quantum Turing Patterns,” [`arXiv:2607.26331 [math-ph]`](https://arxiv.org/abs/2607.26331)**  
 [`Quantum_Turing_Patterns__Kazuki_Ikeda(2026).pdf`](Quantum_Turing_Patterns__Kazuki_Ikeda(2026).pdf)
 
+```bibtex
+@ARTICLE{2026arXiv260726331I,
+       author = {{Ikeda}, Kazuki},
+        title = "{Quantum Turing Patterns}",
+      journal = {arXiv e-prints},
+     keywords = {Mathematical Physics, Statistical Mechanics, Analysis of PDEs, Pattern Formation and Solitons, Quantum Physics},
+         year = 2026,
+        month = jul,
+          eid = {arXiv:2607.26331},
+        pages = {arXiv:2607.26331},
+          doi = {10.48550/arXiv.2607.26331},
+archivePrefix = {arXiv},
+       eprint = {2607.26331},
+ primaryClass = {math-ph},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2026arXiv260726331I},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+```
+## Related references
 K. Ikeda,  
 **“A Zoology of Quantum Turing Patterns,” [`arXiv:2608.20151 [quant-ph]`](https://arxiv.org/abs/2608.20151)**  
 
